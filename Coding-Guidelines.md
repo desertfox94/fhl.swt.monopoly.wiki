@@ -1,0 +1,1 @@
+Um ein einheitliches Layout des Codes sicherzustellen kann das angehängte Formatter Konfiguration in die Eclipse importiert werden.
