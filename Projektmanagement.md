@@ -8,5 +8,8 @@ Vorteile davon sind, dass wir Ein Burndown-Chart und Velocity-Chart für den jew
 
 Rollen für Sprint Nr.1
 
-Product owner\tasdf
-Scrum-master
+Product owner - Johannes Gille
+
+Scrum-slave - Florian Nickel
+
+Test-supervisor - Christoph Thomas
